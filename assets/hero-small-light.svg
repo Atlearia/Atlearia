@@ -37,21 +37,21 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 </g>
 <g class="rise" style="animation-delay:0.35s">
 <text x="28" y="234" font-size="31" font-weight="700" text-anchor="start" fill="#1f2328">8</text>
-<text x="28" y="254" font-size="13.5" font-weight="400" text-anchor="start" fill="#525e6e">PRs merged</text>
-<text x="28" y="271" font-size="13.5" font-weight="400" text-anchor="start" fill="#525e6e">upstream</text>
+<text x="28" y="254" font-size="15" font-weight="400" text-anchor="start" fill="#525e6e">PRs merged</text>
+<text x="28" y="272" font-size="15" font-weight="400" text-anchor="start" fill="#525e6e">upstream</text>
 </g>
 <g class="rise" style="animation-delay:0.46s">
 <text x="157" y="234" font-size="31" font-weight="700" text-anchor="start" fill="#1f2328">5</text>
-<text x="157" y="254" font-size="13.5" font-weight="400" text-anchor="start" fill="#525e6e">upstream</text>
-<text x="157" y="271" font-size="13.5" font-weight="400" text-anchor="start" fill="#525e6e">repositories</text>
+<text x="157" y="254" font-size="15" font-weight="400" text-anchor="start" fill="#525e6e">upstream</text>
+<text x="157" y="272" font-size="15" font-weight="400" text-anchor="start" fill="#525e6e">repositories</text>
 </g>
 <g class="rise" style="animation-delay:0.57s">
 <text x="286" y="234" font-size="31" font-weight="700" text-anchor="start" fill="#1f2328">108.3k</text>
-<text x="286" y="254" font-size="13.5" font-weight="400" text-anchor="start" fill="#525e6e">combined stars</text>
-<text x="286" y="271" font-size="13.5" font-weight="400" text-anchor="start" fill="#525e6e">across them</text>
+<text x="286" y="254" font-size="15" font-weight="400" text-anchor="start" fill="#525e6e">combined stars</text>
+<text x="286" y="272" font-size="15" font-weight="400" text-anchor="start" fill="#525e6e">across them</text>
 </g>
 <g class="rise" style="animation-delay:0.20s">
-<text x="38" y="309" font-size="13" font-weight="400" text-anchor="start" fill="#525e6e" class="mono">pull requests</text>
+<text x="38" y="309" font-size="15" font-weight="400" text-anchor="start" fill="#525e6e" class="mono">pull requests</text>
 <path d="M38 320V453" fill="none" stroke="#525e6e" stroke-width="2" opacity=".75"/>
 </g>
 <path d="M38 335q23 0 23 23" class="branch" fill="none" stroke="#3cbe69" stroke-width="2.4" pathLength="1" stroke-dasharray="1" style="animation-delay:0.32s"/>
@@ -60,7 +60,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <circle cx="61" cy="358" r="3.8" fill="#3cbe69"/>
 <path transform="translate(100 335) scale(0.7)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
 <text x="150" y="340" font-size="15" font-weight="500" text-anchor="end" fill="#905c00">92.9k</text>
-<text x="165" y="340" font-size="15" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">home-assistant/core</text>
+<text x="165" y="340" font-size="17" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">home-assistant/core</text>
 </g>
 <path d="M38 376q23 0 23 23" class="branch" fill="none" stroke="#58a6ff" stroke-width="2.4" pathLength="1" stroke-dasharray="1" style="animation-delay:0.43s"/>
 <g class="rise" style="animation-delay:0.43s">
@@ -68,7 +68,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <circle cx="61" cy="399" r="3.8" fill="#58a6ff"/>
 <path transform="translate(116 376) scale(0.7)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
 <text x="150" y="381" font-size="15" font-weight="500" text-anchor="end" fill="#905c00">78k</text>
-<text x="165" y="381" font-size="15" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">python/cpython</text>
+<text x="165" y="381" font-size="17" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">python/cpython</text>
 </g>
 <path d="M38 417q23 0 23 23" class="branch" fill="none" stroke="#e9a639" stroke-width="2.4" pathLength="1" stroke-dasharray="1" style="animation-delay:0.54s"/>
 <g class="rise" style="animation-delay:0.54s">
@@ -76,6 +76,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <circle cx="61" cy="440" r="3.8" fill="#e9a639"/>
 <path transform="translate(100 417) scale(0.7)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
 <text x="150" y="422" font-size="15" font-weight="500" text-anchor="end" fill="#905c00">12.9k</text>
-<text x="165" y="422" font-size="15" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">rubocop/rubocop</text>
+<text x="165" y="422" font-size="17" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">rubocop/rubocop</text>
 </g>
 </svg>

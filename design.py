@@ -91,7 +91,7 @@ def graph(a, data):
     repos = data["graph"][:3 if small else 7]
     palette = ["#3cbe69", "#58a6ff", "#e9a639", "#f978ba", "#a371f7", "#34cfd5", "#ff796e"]
     a.rise(.2)
-    a.text(x, y-(26 if small else 34), "pull requests", 13 if small else 16, "muted", mono=True)
+    a.text(x, y-(26 if small else 34), "pull requests", 15 if small else 16, "muted", mono=True)
     a.add(f'<path d="M{x} {y-15}V{y+step*len(repos)-5}" fill="none" '
           f'stroke="{a.c["muted"]}" stroke-width="{2 if small else 3}" opacity=".75"/>')
     a.add('</g>')
@@ -112,7 +112,7 @@ def graph(a, data):
         a.star(end-len(stars)*(8 if small else 9.5)-10, yy, 7 if small else 8)
         a.text(end, yy+5, stars, 15 if small else 17, "gold", 500, "end")
         room = 241 if small else 274
-        size = min(15 if small else 18, room/(.62*len(repo)))
+        size = min(17 if small else 18, room/(.62*len(repo)))
         label = repo
         if size < 13:
             label = repo.split("/")[-1]
@@ -148,8 +148,8 @@ def hero(a, user, data):
         xx = x + i * (129 if small else 172)
         a.rise(.35 + .11*i)
         a.text(xx, 234 if small else 392, value, 31 if small else 47, weight=700)
-        a.text(xx, 254 if small else 419, label1, 13.5 if small else 17, "muted")
-        a.text(xx, 271 if small else 441, label2, 13.5 if small else 17, "muted")
+        a.text(xx, 254 if small else 419, label1, 15 if small else 17, "muted")
+        a.text(xx, 272 if small else 441, label2, 15 if small else 17, "muted")
         a.add('</g>')
     graph(a, data)
     return a.end()
@@ -162,9 +162,9 @@ def arrow(a, x, y):
 
 def description(a, lines):
     if a.small:
-        lines = wrap(" ".join(lines), width=25)
+        lines = wrap(" ".join(lines), width=22)
         for i, line in enumerate(lines):
-            a.text(17, 125+18*i, line, 14, "muted")
+            a.text(17, 127+21*i, line, 16.5, "muted")
     else:
         for i, line in enumerate(lines):
             a.text(27, 104+23*i, line, 16, "muted")
@@ -181,7 +181,7 @@ def fix(a, repo, number, lines, logo, stars):
     a.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{a.c["rule"]}"/>')
     org, name = repo.split("/")
     if small:
-        a.text(17, 76, repo, 16.5, weight=650)
+        a.text(17, 76, repo, 18, weight=650)
         a.star(69, 33, 8)
         a.text(81, 38, compact(stars), 14, weight=500)
     else:
@@ -193,7 +193,7 @@ def fix(a, repo, number, lines, logo, stars):
     a.add(f'<g transform="translate({x} {y-8})" fill="none" stroke="{a.c["purple"]}" stroke-width="1.9">'
           '<circle cx="3" cy="3" r="2.1"/><circle cx="3" cy="14" r="2.1"/><circle cx="14" cy="10" r="2.1"/>'
           '<path d="M3 5v7M4.5 5Q6 10 12 10"/></g>')
-    a.text(x+23, y+5, f"#{number} merged", 14 if small else 15.5, "purple", 600)
+    a.text(x+23, y+5, f"#{number} merged", 15.5, "purple", 600)
     arrow(a, w-(32 if small else 39), 25 if small else 30)
     description(a, lines)
     return a.end()
@@ -221,10 +221,10 @@ def project(a, key, name, language, lines):
     a.add(f'<g transform="translate({x+size*.2} {y+size*.2}) scale({size/40})" fill="none" '
           f'stroke="{color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{icon}</g>')
     tx, ty = (17, 76) if small else (89, 44)
-    a.text(tx, ty, name, 17 if small else 19, weight=650)
+    a.text(tx, ty, name, 19, weight=650)
     dot = {"JavaScript":"#f1e05a", "TypeScript":"#3178c6"}[language]
     a.add(f'<circle cx="{tx+5}" cy="{ty+18}" r="5.5" fill="{dot}" stroke="#1f232820"/>')
-    a.text(tx+17, ty+23, language, 14 if small else 15.5, "muted")
+    a.text(tx+17, ty+23, language, 15.5, "muted")
     arrow(a, w-(32 if small else 39), 25 if small else 30)
     description(a, lines)
     return a.end()
@@ -244,6 +244,6 @@ def numbers(a, stats):
         a.text(x if i else x+(16 if small else 23), y, value, 31 if small else 46,
                "ink" if i else "gold", 700, "middle")
         a.text(x, y+(23 if small else 33), label, 16 if small else 18, "ink", 500, "middle")
-        a.text(x, y+(42 if small else 57), sub, 13 if small else 15.5, "muted", 400, "middle")
+        a.text(x, y+(42 if small else 57), sub, 14.5 if small else 15.5, "muted", 400, "middle")
         a.add('</g>')
     return a.end()

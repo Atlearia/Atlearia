@@ -22,7 +22,7 @@ FIXES = [
     ("sqlfluff/sqlfluff", 9464,
      ("A new command generates expected YAML", "for Jinja tests from the SQL files.")),
     ("fonttools/fonttools", 4529,
-     ("Fixed a filter that lost parts of a glyph", "when it contained only variable components.")),
+     ("A filter now keeps variable components", "even in glyphs without outlines.")),
     ("fonttools/fonttools", 4517,
      ("Font authors now get a warning when a", "layout table drops feature variations.")),
 ]
@@ -117,8 +117,9 @@ def build(prs, data):
         ) + '\n</p>'
 
     def links(items):
-        return '<p align="center">' + ' &nbsp;·&nbsp; '.join(
-            f'<a href="{design.esc(url)}">{title}</a>' for title, url in items
+        return '<p align="center">' + ' · '.join(
+            f'<a href="{design.esc(url)}">{design.esc(title).replace(" ", "&nbsp;")}</a>'
+            for title, url in items
         ) + '</p>'
 
     pulls = GITHUB + "search?type=pullrequests&q=" + quote(f"is:pr author:{USER} is:public")
@@ -141,12 +142,12 @@ def build(prs, data):
     ]
     sections = [
         hero,
-        links([("Portfolio", SITE), ("My repos", f"{GITHUB}{USER}?tab=repositories&type=source"),
-               ("All PRs", pulls), ("Upstream merges", merged)]),
+        links([("Portfolio", SITE), ("Repos", f"{GITHUB}{USER}?tab=repositories&type=source"),
+               ("All PRs", pulls), ("Upstream PRs", merged)]),
         "### By the numbers", stats,
         "### Merged upstream", grid(fixes),
         "### Built", grid(projects),
-        links([("Play The Neon Cat", GAME), ("Try Crest", "https://mpchacks.vercel.app/"),
+        links([("The Neon Cat", GAME), ("Crest", "https://mpchacks.vercel.app/"),
                ("Pizza Lunch Rush", "https://mckinsey-ai-hackathon.vercel.app/")]),
     ]
     files["README.md"] = "\n\n".join(sections) + "\n"
