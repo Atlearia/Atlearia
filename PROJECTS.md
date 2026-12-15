@@ -36,5 +36,4 @@ Interactive apps, games, computer vision experiments and Minecraft mods by [Atle
 | Project | What it explores |
 | --- | --- |
 | [Ethereal Bow](https://github.com/Atlearia/etherealbow_Fabric_1.20.1) | A Minecraft 1.20.1 Fabric mod with a fantasy bow, luminous beam shots, custom particles and sounds. |
-| [Armoured Pillagers](https://github.com/Atlearia/armour-on-pillager) | An experimental Minecraft 1.21.7 Fabric mod exploring pillager equipment, armour rendering and siege behavior. |
 | [Forge Modding Lab](https://github.com/Atlearia/forge-1.21.1-52.1.1-mdk) | A Minecraft 1.21.1 Forge 52.1.1 learning project with the mod entry point, event hooks and configuration scaffolding. |
