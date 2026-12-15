@@ -89,7 +89,6 @@ def summarize(prs, get=github):
         ],
         "stats": [
             (str(sum(len(event["awards"]) for event in hackathons)), "hackathon awards"),
-            (str(len(hackathons)), "hackathons"),
             (str(len(prs)), "PRs opened"),
             (str(sum(prs.values())), "PRs merged"),
         ],

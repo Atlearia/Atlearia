@@ -16,7 +16,7 @@ class ProfileChecks(unittest.TestCase):
         prs = {("outside/tools", 5): True, ("outside/tools", 9): True,
                ("another/engine", 2): False, (build.USER.lower()+"/test", 8): True}
         data = build.summarize(prs, repo_info)
-        self.assertEqual([x[0] for x in data["stats"]], ["10", "13", "4", "3"])
+        self.assertEqual([x[0] for x in data["stats"]], ["10", "4", "3"])
         self.assertEqual([x[0] for x in data["highlights"]], ["2", "1", "1.7k"])
         self.assertEqual(data["graph"], ["another/engine", "outside/tools"])
 
