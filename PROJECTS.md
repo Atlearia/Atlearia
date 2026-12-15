@@ -19,7 +19,6 @@ Interactive apps, games, computer vision experiments and Minecraft mods by [Atle
 | --- | --- |
 | [Stride Ahead](https://github.com/Atlearia/AGEEI) | A pedestrian-assistance research prototype combining object detection, scene interpretation and spoken alerts. |
 | [HopeHarvest](https://github.com/Atlearia/Hope-Harvest-) | A GPU inference API that detects shelf products and reads price labels with Grounding DINO and Qwen3-VL. |
-| [Florence](https://github.com/Atlearia/florence-r2-mts-take-home-submission) | A mobile care-notes prototype with cited answers, voice interaction and reviewed record changes. Fictional demo data. |
 | [Youmii](https://github.com/Atlearia/Youmii) | An animated Windows desktop companion with local Ollama chat, conversation memory and mini-games. |
 
 ## Interfaces and experiments
