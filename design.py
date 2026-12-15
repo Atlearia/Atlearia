@@ -236,18 +236,15 @@ def project(a, key, name, language, lines):
 
 def numbers(a, stats):
     small = a.small
-    a.frame(440 if small else 1100, 224 if small else 170, ". ".join(" ".join(x) for x in stats))
-    lines = "M220 20V204M24 112H416" if small else "M278 34V136M550 34V136M822 34V136"
+    a.frame(440 if small else 1100, 200 if small else 146, ". ".join(" ".join(x) for x in stats))
+    lines = "M220 20V180M24 100H416" if small else "M278 30V116M550 30V116M822 30V116"
     a.add(f'<path stroke="{a.c["rule"]}" d="{lines}"/>')
-    for i, (value, label, sub) in enumerate(stats):
+    for i, (value, label) in enumerate(stats):
         x = 112+216*(i%2) if small else 142+i*272
-        y = 51+103*(i//2) if small else 83
+        y = 50+100*(i//2) if small else 75
         a.rise(.11*i)
-        if i == 0:
-            a.star(x-(len(value)*8.6+8 if small else len(value)*12.2+11), y-(12 if small else 16), 15 if small else 21)
-        a.text(x if i else x+(16 if small else 23), y, value, 31 if small else 46,
+        a.text(x, y, value, 31 if small else 46,
                "ink" if i else "gold", 700, "middle")
         a.text(x, y+(23 if small else 33), label, 16 if small else 18, "ink", 500, "middle")
-        a.text(x, y+(42 if small else 57), sub, 14.5 if small else 15.5, "muted", 400, "middle")
         a.add('</g>')
     return a.end()

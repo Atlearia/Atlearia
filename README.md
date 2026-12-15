@@ -16,7 +16,7 @@
 
 ### By the numbers
 
-<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3AAtlearia%20is%3Apublic"><picture><source media="(max-width: 980px) and (prefers-color-scheme: dark)" srcset="assets/stats-small-dark.svg"><source media="(max-width: 980px)" srcset="assets/stats-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="215.6k total stars on repos I sent PRs to. 14 repositories with a PR from me. 46 PRs opened all public repositories. 34 PRs merged including my own repos"></picture></a>
+<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3AAtlearia%20is%3Apublic"><picture><source media="(max-width: 980px) and (prefers-color-scheme: dark)" srcset="assets/stats-small-dark.svg"><source media="(max-width: 980px)" srcset="assets/stats-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="10 hackathon awards. 13 hackathons. 46 PRs opened. 34 PRs merged"></picture></a>
 
 ### Merged upstream
 

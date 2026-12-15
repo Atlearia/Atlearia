@@ -70,6 +70,7 @@ def public_prs(get=github):
 
 
 def summarize(prs, get=github):
+    hackathons = json.loads((ROOT / "hackathons.json").read_text(encoding="utf-8"))
     stars = {}
     for repo in sorted({repo for repo, _ in prs}):
         info = get("repos/" + repo)
@@ -87,10 +88,10 @@ def summarize(prs, get=github):
             (design.compact(sum(stars[name] for name in merged)), "combined stars", "across them"),
         ],
         "stats": [
-            (design.compact(sum(stars.values())), "total stars", "on repos I sent PRs to"),
-            (str(len(stars)), "repositories", "with a PR from me"),
-            (str(len(prs)), "PRs opened", "all public repositories"),
-            (str(sum(prs.values())), "PRs merged", "including my own repos"),
+            (str(sum(len(event["awards"]) for event in hackathons)), "hackathon awards"),
+            (str(len(hackathons)), "hackathons"),
+            (str(len(prs)), "PRs opened"),
+            (str(sum(prs.values())), "PRs merged"),
         ],
     }
 
