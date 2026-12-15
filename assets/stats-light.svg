@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="170" viewBox="0 0 1100 170" role="img" aria-label="215.6k total stars on repos I sent PRs to. 14 repositories with a PR from me. 46 PRs opened all public repositories. 34 PRs merged including my own repos">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:enter .50s ease-out backwards}
+  .branch{animation:trace .65s ease-out backwards}
+  @keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+</style>
+<rect x="6" y="6" width="1088" height="158" rx="15" fill="#f6f8fa" stroke="#d0d7de"/>
+<path stroke="#d0d7de" d="M278 34V136M550 34V136M822 34V136"/>
+<g class="rise" style="animation-delay:0.00s">
+<path transform="translate(57.80000000000001 67) scale(2.1)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="165" y="83" font-size="46" font-weight="700" text-anchor="middle" fill="#905c00">215.6k</text>
+<text x="142" y="116" font-size="18" font-weight="500" text-anchor="middle" fill="#1f2328">total stars</text>
+<text x="142" y="140" font-size="15.5" font-weight="400" text-anchor="middle" fill="#525e6e">on repos I sent PRs to</text>
+</g>
+<g class="rise" style="animation-delay:0.11s">
+<text x="414" y="83" font-size="46" font-weight="700" text-anchor="middle" fill="#1f2328">14</text>
+<text x="414" y="116" font-size="18" font-weight="500" text-anchor="middle" fill="#1f2328">repositories</text>
+<text x="414" y="140" font-size="15.5" font-weight="400" text-anchor="middle" fill="#525e6e">with a PR from me</text>
+</g>
+<g class="rise" style="animation-delay:0.22s">
+<text x="686" y="83" font-size="46" font-weight="700" text-anchor="middle" fill="#1f2328">46</text>
+<text x="686" y="116" font-size="18" font-weight="500" text-anchor="middle" fill="#1f2328">PRs opened</text>
+<text x="686" y="140" font-size="15.5" font-weight="400" text-anchor="middle" fill="#525e6e">all public repositories</text>
+</g>
+<g class="rise" style="animation-delay:0.33s">
+<text x="958" y="83" font-size="46" font-weight="700" text-anchor="middle" fill="#1f2328">34</text>
+<text x="958" y="116" font-size="18" font-weight="500" text-anchor="middle" fill="#1f2328">PRs merged</text>
+<text x="958" y="140" font-size="15.5" font-weight="400" text-anchor="middle" fill="#525e6e">including my own repos</text>
+</g>
+</svg>

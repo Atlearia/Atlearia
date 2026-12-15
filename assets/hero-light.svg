@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-label="Atlearia. I fix bugs in Python libraries. I also make games about physics and pizza.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:enter .50s ease-out backwards}
+  .branch{animation:trace .65s ease-out backwards}
+  @keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+</style>
+<rect x="6" y="6" width="1088" height="468" rx="15" fill="#ffffff" stroke="#d0d7de"/>
+<defs><radialGradient id="wash" cx="24%" cy="26%" r="65%"><stop stop-color="#b487ff" stop-opacity=".195"/><stop offset="1" stop-color="#b487ff" stop-opacity="0"/></radialGradient></defs>
+<rect x="6" y="6" width="1088" height="468" rx="15" fill="url(#wash)"/>
+<g class="rise" style="animation-delay:0.00s">
+<text x="64" y="73" font-size="17" font-weight="500" text-anchor="start" fill="#7541c9" class="mono">$ git log --author=Atlearia</text>
+<text x="61" y="158" font-size="86" font-weight="800" text-anchor="start" fill="#1f2328" letter-spacing="-2">Atlearia</text>
+<g transform="translate(500 118) scale(1.03)" fill="#7541c9">
+<path d="M6-28A29 29 0 1 0 28 11A26 26 0 0 1 6-28Z"/>
+<path transform="translate(19 -17) scale(1.0)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<path transform="translate(42 -35) scale(0.5)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<path transform="translate(-29 -43) scale(0.4)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<path transform="translate(-46 7) scale(0.4)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<path transform="translate(34 30) scale(0.3)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<circle cx="-13" cy="-51" r="2" opacity=".7"/>
+<circle cx="52" cy="4" r="1.5" opacity=".7"/>
+<circle cx="-50" cy="-25" r="1.6" opacity=".7"/>
+<circle cx="-31" cy="29" r="1.6" opacity=".7"/>
+<circle cx="-53" cy="38" r="1" opacity=".7"/>
+<circle cx="6" cy="40" r="1" opacity=".7"/>
+</g>
+</g>
+<g class="rise" style="animation-delay:0.15s">
+<text x="64" y="211" font-size="27" font-weight="400" text-anchor="start" fill="#1f2328">I fix bugs in Python libraries.</text>
+<text x="64" y="246" font-size="27" font-weight="400" text-anchor="start" fill="#1f2328">I also make games about</text>
+<text x="64" y="281" font-size="27" font-weight="400" text-anchor="start" fill="#1f2328">physics and pizza.</text>
+<text x="64" y="323" font-size="19" font-weight="400" text-anchor="start" fill="#525e6e">Python  ·  TypeScript  ·  JavaScript</text>
+</g>
+<g class="rise" style="animation-delay:0.35s">
+<text x="64" y="392" font-size="47" font-weight="700" text-anchor="start" fill="#1f2328">8</text>
+<text x="64" y="419" font-size="17" font-weight="400" text-anchor="start" fill="#525e6e">PRs merged</text>
+<text x="64" y="441" font-size="17" font-weight="400" text-anchor="start" fill="#525e6e">upstream</text>
+</g>
+<g class="rise" style="animation-delay:0.46s">
+<text x="236" y="392" font-size="47" font-weight="700" text-anchor="start" fill="#1f2328">5</text>
+<text x="236" y="419" font-size="17" font-weight="400" text-anchor="start" fill="#525e6e">upstream</text>
+<text x="236" y="441" font-size="17" font-weight="400" text-anchor="start" fill="#525e6e">repositories</text>
+</g>
+<g class="rise" style="animation-delay:0.57s">
+<text x="408" y="392" font-size="47" font-weight="700" text-anchor="start" fill="#1f2328">108.3k</text>
+<text x="408" y="419" font-size="17" font-weight="400" text-anchor="start" fill="#525e6e">combined stars</text>
+<text x="408" y="441" font-size="17" font-weight="400" text-anchor="start" fill="#525e6e">across them</text>
+</g>
+<g class="rise" style="animation-delay:0.20s">
+<text x="632" y="48" font-size="16" font-weight="400" text-anchor="start" fill="#525e6e" class="mono">pull requests</text>
+<path d="M632 67V448" fill="none" stroke="#525e6e" stroke-width="3" opacity=".75"/>
+</g>
+<path d="M632 82q32 0 32 32" class="branch" fill="none" stroke="#3cbe69" stroke-width="3" pathLength="1" stroke-dasharray="1" style="animation-delay:0.32s"/>
+<g class="rise" style="animation-delay:0.32s">
+<circle cx="632" cy="82" r="7.5" fill="#ffffff" stroke="#7541c9" stroke-width="3.3"/>
+<circle cx="664" cy="114" r="4.5" fill="#3cbe69"/>
+<path transform="translate(708.5 82) scale(0.8)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="766" y="87" font-size="17" font-weight="500" text-anchor="end" fill="#905c00">92.9k</text>
+<text x="781" y="87" font-size="18" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">home-assistant/core</text>
+</g>
+<path d="M632 135q32 0 32 32" class="branch" fill="none" stroke="#58a6ff" stroke-width="3" pathLength="1" stroke-dasharray="1" style="animation-delay:0.43s"/>
+<g class="rise" style="animation-delay:0.43s">
+<circle cx="632" cy="135" r="7.5" fill="#ffffff" stroke="#7541c9" stroke-width="3.3"/>
+<circle cx="664" cy="167" r="4.5" fill="#58a6ff"/>
+<path transform="translate(727.5 135) scale(0.8)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="766" y="140" font-size="17" font-weight="500" text-anchor="end" fill="#905c00">78k</text>
+<text x="781" y="140" font-size="18" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">python/cpython</text>
+</g>
+<path d="M632 188q32 0 32 32" class="branch" fill="none" stroke="#e9a639" stroke-width="3" pathLength="1" stroke-dasharray="1" style="animation-delay:0.54s"/>
+<g class="rise" style="animation-delay:0.54s">
+<circle cx="632" cy="188" r="7.5" fill="#ffffff" stroke="#7541c9" stroke-width="3.3"/>
+<circle cx="664" cy="220" r="4.5" fill="#e9a639"/>
+<path transform="translate(708.5 188) scale(0.8)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="766" y="193" font-size="17" font-weight="500" text-anchor="end" fill="#905c00">12.9k</text>
+<text x="781" y="193" font-size="18" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">rubocop/rubocop</text>
+</g>
+<path d="M632 241q32 0 32 32" class="branch" fill="none" stroke="#f978ba" stroke-width="3" pathLength="1" stroke-dasharray="1" style="animation-delay:0.65s"/>
+<g class="rise" style="animation-delay:0.65s">
+<circle cx="632" cy="241" r="7.5" fill="#ffffff" stroke="#7541c9" stroke-width="3.3"/>
+<circle cx="664" cy="273" r="4.5" fill="#f978ba"/>
+<path transform="translate(708.5 241) scale(0.8)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="766" y="246" font-size="17" font-weight="500" text-anchor="end" fill="#905c00">10.1k</text>
+<text x="781" y="246" font-size="18" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">sqlfluff/sqlfluff</text>
+</g>
+<path d="M632 294q32 0 32 32" class="branch" fill="none" stroke="#a371f7" stroke-width="3" pathLength="1" stroke-dasharray="1" style="animation-delay:0.76s"/>
+<g class="rise" style="animation-delay:0.76s">
+<circle cx="632" cy="294" r="7.5" fill="#ffffff" stroke="#7541c9" stroke-width="3.3"/>
+<circle cx="664" cy="326" r="4.5" fill="#a371f7"/>
+<path transform="translate(718.0 294) scale(0.8)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="766" y="299" font-size="17" font-weight="500" text-anchor="end" fill="#905c00">8.1k</text>
+<text x="781" y="299" font-size="18" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">sphinx-doc/sphinx</text>
+</g>
+<path d="M632 347q32 0 32 32" class="branch" fill="none" stroke="#34cfd5" stroke-width="3" pathLength="1" stroke-dasharray="1" style="animation-delay:0.87s"/>
+<g class="rise" style="animation-delay:0.87s">
+<circle cx="632" cy="347" r="7.5" fill="#ffffff" stroke="#7541c9" stroke-width="3.3"/>
+<circle cx="664" cy="379" r="4.5" fill="#34cfd5"/>
+<path transform="translate(718.0 347) scale(0.8)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="766" y="352" font-size="17" font-weight="500" text-anchor="end" fill="#905c00">5.4k</text>
+<text x="781" y="352" font-size="18" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">fonttools/fonttools</text>
+</g>
+<path d="M632 400q32 0 32 32" class="branch" fill="none" stroke="#ff796e" stroke-width="3" pathLength="1" stroke-dasharray="1" style="animation-delay:0.98s"/>
+<g class="rise" style="animation-delay:0.98s">
+<circle cx="632" cy="400" r="7.5" fill="#ffffff" stroke="#7541c9" stroke-width="3.3"/>
+<circle cx="664" cy="432" r="4.5" fill="#ff796e"/>
+<path transform="translate(718.0 400) scale(0.8)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="766" y="405" font-size="17" font-weight="500" text-anchor="end" fill="#905c00">4.3k</text>
+<text x="781" y="405" font-size="18" font-weight="600" text-anchor="start" fill="#1f2328" class="mono">pydata/xarray</text>
+</g>
+</svg>

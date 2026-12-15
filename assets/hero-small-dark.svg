@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="461" viewBox="0 0 440 461" role="img" aria-label="Atlearia. I fix bugs in Python libraries. I also make games about physics and pizza.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:enter .50s ease-out backwards}
+  .branch{animation:trace .65s ease-out backwards}
+  @keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+</style>
+<rect x="3" y="3" width="434" height="455" rx="12" fill="#0d1117" stroke="#30363d"/>
+<defs><radialGradient id="wash" cx="24%" cy="26%" r="65%"><stop stop-color="#a371f7" stop-opacity=".195"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient></defs>
+<rect x="3" y="3" width="434" height="455" rx="12" fill="url(#wash)"/>
+<g class="rise" style="animation-delay:0.00s">
+<text x="28" y="39" font-size="14" font-weight="500" text-anchor="start" fill="#ba97ff" class="mono">$ git log --author=Atlearia</text>
+<text x="25" y="98" font-size="59" font-weight="800" text-anchor="start" fill="#edf1fa" letter-spacing="-2">Atlearia</text>
+<g transform="translate(355 75) scale(0.72)" fill="#ba97ff">
+<path d="M6-28A29 29 0 1 0 28 11A26 26 0 0 1 6-28Z"/>
+<path transform="translate(19 -17) scale(1.0)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<path transform="translate(42 -35) scale(0.5)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<path transform="translate(-29 -43) scale(0.4)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<path transform="translate(-46 7) scale(0.4)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<path transform="translate(34 30) scale(0.3)" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+<circle cx="-13" cy="-51" r="2" opacity=".7"/>
+<circle cx="52" cy="4" r="1.5" opacity=".7"/>
+<circle cx="-50" cy="-25" r="1.6" opacity=".7"/>
+<circle cx="-31" cy="29" r="1.6" opacity=".7"/>
+<circle cx="-53" cy="38" r="1" opacity=".7"/>
+<circle cx="6" cy="40" r="1" opacity=".7"/>
+</g>
+</g>
+<g class="rise" style="animation-delay:0.15s">
+<text x="28" y="134" font-size="18" font-weight="400" text-anchor="start" fill="#edf1fa">I fix bugs in Python libraries.</text>
+<text x="28" y="158" font-size="18" font-weight="400" text-anchor="start" fill="#edf1fa">I also make games about physics and pizza.</text>
+<text x="28" y="188" font-size="15" font-weight="400" text-anchor="start" fill="#a3adbd">Python  ·  TypeScript  ·  JavaScript</text>
+</g>
+<g class="rise" style="animation-delay:0.35s">
+<text x="28" y="234" font-size="31" font-weight="700" text-anchor="start" fill="#edf1fa">8</text>
+<text x="28" y="254" font-size="13.5" font-weight="400" text-anchor="start" fill="#a3adbd">PRs merged</text>
+<text x="28" y="271" font-size="13.5" font-weight="400" text-anchor="start" fill="#a3adbd">upstream</text>
+</g>
+<g class="rise" style="animation-delay:0.46s">
+<text x="157" y="234" font-size="31" font-weight="700" text-anchor="start" fill="#edf1fa">5</text>
+<text x="157" y="254" font-size="13.5" font-weight="400" text-anchor="start" fill="#a3adbd">upstream</text>
+<text x="157" y="271" font-size="13.5" font-weight="400" text-anchor="start" fill="#a3adbd">repositories</text>
+</g>
+<g class="rise" style="animation-delay:0.57s">
+<text x="286" y="234" font-size="31" font-weight="700" text-anchor="start" fill="#edf1fa">108.3k</text>
+<text x="286" y="254" font-size="13.5" font-weight="400" text-anchor="start" fill="#a3adbd">combined stars</text>
+<text x="286" y="271" font-size="13.5" font-weight="400" text-anchor="start" fill="#a3adbd">across them</text>
+</g>
+<g class="rise" style="animation-delay:0.20s">
+<text x="38" y="309" font-size="13" font-weight="400" text-anchor="start" fill="#a3adbd" class="mono">pull requests</text>
+<path d="M38 320V453" fill="none" stroke="#a3adbd" stroke-width="2" opacity=".75"/>
+</g>
+<path d="M38 335q23 0 23 23" class="branch" fill="none" stroke="#3cbe69" stroke-width="2.4" pathLength="1" stroke-dasharray="1" style="animation-delay:0.32s"/>
+<g class="rise" style="animation-delay:0.32s">
+<circle cx="38" cy="335" r="6" fill="#0d1117" stroke="#ba97ff" stroke-width="3.3"/>
+<circle cx="61" cy="358" r="3.8" fill="#3cbe69"/>
+<path transform="translate(100 335) scale(0.7)" fill="#f0be55" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="150" y="340" font-size="15" font-weight="500" text-anchor="end" fill="#f0be55">92.9k</text>
+<text x="165" y="340" font-size="15" font-weight="600" text-anchor="start" fill="#edf1fa" class="mono">home-assistant/core</text>
+</g>
+<path d="M38 376q23 0 23 23" class="branch" fill="none" stroke="#58a6ff" stroke-width="2.4" pathLength="1" stroke-dasharray="1" style="animation-delay:0.43s"/>
+<g class="rise" style="animation-delay:0.43s">
+<circle cx="38" cy="376" r="6" fill="#0d1117" stroke="#ba97ff" stroke-width="3.3"/>
+<circle cx="61" cy="399" r="3.8" fill="#58a6ff"/>
+<path transform="translate(116 376) scale(0.7)" fill="#f0be55" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="150" y="381" font-size="15" font-weight="500" text-anchor="end" fill="#f0be55">78k</text>
+<text x="165" y="381" font-size="15" font-weight="600" text-anchor="start" fill="#edf1fa" class="mono">python/cpython</text>
+</g>
+<path d="M38 417q23 0 23 23" class="branch" fill="none" stroke="#e9a639" stroke-width="2.4" pathLength="1" stroke-dasharray="1" style="animation-delay:0.54s"/>
+<g class="rise" style="animation-delay:0.54s">
+<circle cx="38" cy="417" r="6" fill="#0d1117" stroke="#ba97ff" stroke-width="3.3"/>
+<circle cx="61" cy="440" r="3.8" fill="#e9a639"/>
+<path transform="translate(100 417) scale(0.7)" fill="#f0be55" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="150" y="422" font-size="15" font-weight="500" text-anchor="end" fill="#f0be55">12.9k</text>
+<text x="165" y="422" font-size="15" font-weight="600" text-anchor="start" fill="#edf1fa" class="mono">rubocop/rubocop</text>
+</g>
+</svg>

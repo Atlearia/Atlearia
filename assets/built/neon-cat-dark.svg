@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="155" viewBox="0 0 440 155" role="img" aria-label="The Neon Cat. Use heat, cold and gravity to solve seven physics puzzles in your browser.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:enter .50s ease-out backwards}
+  .branch{animation:trace .65s ease-out backwards}
+  @keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+</style>
+<rect x="6" y="6" width="428" height="143" rx="15" fill="#161b22" stroke="#30363d"/>
+<rect x="27" y="26" width="48" height="48" rx="12.0" fill="#ba97ff" opacity=".14"/>
+<g transform="translate(36.6 35.6) scale(1.2)" fill="none" stroke="#ba97ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13V4l6 4q3-1 6 0l6-4v9c1 5-3 8-9 8s-10-3-9-8Z"/><path d="M8 12v2m8-2v2m-5 2h2l-1 1Z"/></g>
+<text x="89" y="44" font-size="19" font-weight="650" text-anchor="start" fill="#edf1fa">The Neon Cat</text>
+<circle cx="94" cy="62" r="5.5" fill="#f1e05a" stroke="#1f232820"/>
+<text x="106" y="67" font-size="15.5" font-weight="400" text-anchor="start" fill="#a3adbd">JavaScript</text>
+<path d="M401 40l10-10m-10 0h10v10" stroke="#a3adbd" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="27" y="104" font-size="16" font-weight="400" text-anchor="start" fill="#a3adbd">Use heat, cold and gravity to solve seven</text>
+<text x="27" y="127" font-size="16" font-weight="400" text-anchor="start" fill="#a3adbd">physics puzzles in your browser.</text>
+</svg>

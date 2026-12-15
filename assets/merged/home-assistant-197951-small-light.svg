@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="213" viewBox="0 0 220 213" role="img" aria-label="home-assistant/core #197951 merged. Bang &amp; Olufsen speakers now finish setup even when Beolink is turned off.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:enter .50s ease-out backwards}
+  .branch{animation:trace .65s ease-out backwards}
+  @keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+</style>
+<rect x="3" y="3" width="214" height="207" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<defs><clipPath id="logo"><circle cx="34" cy="33" r="17"/></clipPath></defs>
+<image x="17" y="16" width="34" height="34" clip-path="url(#logo)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAEW0lEQVR4nOzcTWwbRRQH8DdvdtfGcYqTNG2Im7aREA2BAkIgoQrRU29ICCQ48ClxaThwKOFSVXBACDj1AAKBekKoqgQSOcCRCwgJOJQbEMihteoIOYEEB0Id784OcsxsA13HH93ZmcRvZg+7G3s9+8t4Znct/Z2xL9aASuuCaoWACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACGgXAzlqxXx5bC8+MsoZwNxvYm45VLsJaBPo1AR/ofhvYx64GSezwdkrQv2x779iW3WadabovDTB1VZ/A12vY5UR2qljjxFaq2OJEdqsY4MRWq5j3Ajt1zFrhDtCx6AR7hQdU0ZOAsdISGfVl9//2bjDuHcQh1ymdv+/zGweJLXrbMcSnQ8Wg3fKoi4b6x6DFw/wk0XHBiOef/a0Wjemc6Ei3iiJ6HQFwDdrctRld+ZbjgD37UGXNV6mduzYMaitjpTyvXKgtq6Vd8uBlNL4eIRmdQBgxYeKrza2lIoPKzFuaRuhWR0AGOAQe4ocINdB63QboVkdAMhydrwQM2cdL7CbeMu5LDUjNKvTXF6ddG7xoq3GMubBK5NdHEGfERrXAYDxDH561BtXRuMezB31ipnu2qbJCI3rNOuIy6KLwyGXjbiso7fpN0oS6Kn92JtOgmWm6Dy9H20EGnZg9qBhneby8kFnxLEP6Il9PM9Z12/TUHOcPb4PrQM6MZzYoVrVUi2cXfCPXdw4dnFjdsEv1Vr+dnZiOLGRKLG+eFtOb/dZ+Dt88ge/qm7YPvs9/KoaXph2b82h1sYk9m/PoF6g1y8HkU5zqQbw2uVAd2MSA9Ja14X8Nu7G/bs1uS62u6HtF6B6CLEMEmAjhD4HagCtCxk7WE5kYLinS0oDg/T2VUpZqQMwGPO6Pp9yLXzmRz92sDk1ob39aQB9udp4YHip1viWTGbZmcP8oUKn03BTZ7GutlXZw+H0IefhvYlN58aAvv4jnPk5iOafSzV5cj44N8UeLGC3OkMOnJtyZaMjwpEc0z1vpgT0Zsn/7+wMAuCtkv95IaN2dKrz4e3u1EDag6bez6v6cuGq2thSfrkK1UDar6MdCFkvH7ziS0t0tAMNOuzugRgkl8HiRsse9GsdLNHRDgQAZw471z8a9CU895M/v97mIs+4ThpA9wzi+Wn3/kGGmx8Wnexq0MbIBp00ZjEAuCuP5+/w6qFkAJX6tfGlaRSrYIlOGj0oKh4yF9mBLH407Ra97fpRntuikypQVNsaHcoyS3TMALUyWqrL9u/sE6BYo+W4X+h3D9BaIDt9aQujBGsPjdEO9PGSiN1vxOiTJXGjh0h8mj97RQQSHh3l+S6fQAy57P0j7vPzfvQVExJ6fpD6l4C5ZfF2OTEgRjmKlKNIOYqUo0g5ipSjSDmKlKNIOYqUo0g5ipSjSDmKlKNIOYqUo0g5ipSjSDmKlKNIOYqUo0g5ipSjSDmKlKPYBzmK/wwAo6R0mt5eR6AAAAAASUVORK5CYII="/>
+<circle cx="34" cy="33" r="17" fill="none" stroke="#d0d7de"/>
+<text x="17" y="76" font-size="16.5" font-weight="650" text-anchor="start" fill="#1f2328">home-assistant/core</text>
+<path transform="translate(69 33) scale(0.8)" fill="#905c00" d="M0-10 2.94-3.95 9.51-3.09 4.76 1.6 5.88 8.1 0 5-5.88 8.1-4.76 1.6-9.51-3.09-2.94-3.95Z"/>
+<text x="81" y="38" font-size="14" font-weight="500" text-anchor="start" fill="#1f2328">92.9k</text>
+<g transform="translate(17 86)" fill="none" stroke="#7541c9" stroke-width="1.9"><circle cx="3" cy="3" r="2.1"/><circle cx="3" cy="14" r="2.1"/><circle cx="14" cy="10" r="2.1"/><path d="M3 5v7M4.5 5Q6 10 12 10"/></g>
+<text x="40" y="99" font-size="14" font-weight="600" text-anchor="start" fill="#7541c9">#197951 merged</text>
+<path d="M188 35l10-10m-10 0h10v10" stroke="#525e6e" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="17" y="125" font-size="14" font-weight="400" text-anchor="start" fill="#525e6e">Bang &amp; Olufsen speakers</text>
+<text x="17" y="143" font-size="14" font-weight="400" text-anchor="start" fill="#525e6e">now finish setup even</text>
+<text x="17" y="161" font-size="14" font-weight="400" text-anchor="start" fill="#525e6e">when Beolink is turned</text>
+<text x="17" y="179" font-size="14" font-weight="400" text-anchor="start" fill="#525e6e">off.</text>
+</svg>
