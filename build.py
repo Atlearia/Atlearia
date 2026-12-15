@@ -35,6 +35,10 @@ PROJECTS = [
      ("Run a school pizza counter and practice", "math with a bilingual coach.")),
     ("portfolio", "Portfolio", "JavaScript", "Website",
      ("A 3D portfolio set in a candlelit study,", "with an open book on the desk.")),
+    ("stride", "Stride Ahead", "Python", "AGEEI",
+     ("Computer vision research for detecting", "and describing outdoor hazards.")),
+    ("youmii", "Youmii", "C#", "Youmii",
+     ("An animated desktop companion with", "local AI chat, memory and mini-games.")),
 ]
 
 
@@ -144,11 +148,12 @@ def build(prs, data):
         hero,
         links([("Portfolio", SITE), ("Repos", f"{GITHUB}{USER}?tab=repositories&type=source"),
                ("All PRs", pulls), ("Upstream PRs", merged)]),
-        "### By the numbers", stats,
-        "### Merged upstream", grid(fixes),
         "### Built", grid(projects),
         links([("The Neon Cat", GAME), ("Crest", "https://mpchacks.vercel.app/"),
                ("Pizza Lunch Rush", "https://mckinsey-ai-hackathon.vercel.app/")]),
+        '<p align="center"><a href="PROJECTS.md">Explore all projects →</a></p>',
+        "### By the numbers", stats,
+        "### Merged upstream", grid(fixes),
     ]
     files["README.md"] = "\n\n".join(sections) + "\n"
     return files

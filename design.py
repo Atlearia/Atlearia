@@ -3,7 +3,7 @@ from base64 import b64encode
 from html import escape as esc
 from textwrap import wrap
 
-BIO = "I fix bugs in Python libraries. I also make games about physics and pizza."
+BIO = "I build apps, games and ML tools. I also fix bugs in Python libraries."
 THEMES = {
     "dark": dict(bg="#0d1117", panel="#161b22", rule="#30363d", ink="#edf1fa",
                  muted="#a3adbd", purple="#ba97ff", glow="#a371f7", gold="#f0be55",
@@ -207,6 +207,9 @@ ICONS = {
                       '<circle cx="10" cy="11" r="1"/><circle cx="14" cy="14" r="1"/>'),
     "portfolio": ("gold", '<path d="M12 7Q8 4 2 5v14q6-1 10 2 4-3 10-2V5q-6-1-10 2v14"/>'
                           '<path d="M5 10q2-.3 4 .6m6 0q2-.9 4-.6"/>'),
+    "stride": ("mint", '<path d="M3 22 8 3m13 19L16 3M12 22v-3m0-4v-3m0-5V5m-5-1 5-3 5 3"/>'),
+    "youmii": ("purple", '<path d="M3 11a9 9 0 1 1 18 0v10l-4-3-5 3-5-3-4 3Z"/>'
+                         '<path d="M8 9v2m8-2v2m-7 3q3 3 6 0"/>'),
 }
 
 
@@ -214,7 +217,7 @@ def project(a, key, name, language, lines):
     small = a.small
     w, h = (220, 213) if small else (440, 155)
     a.frame(w, h, f"{name}. {' '.join(lines)}")
-    accent, icon = ICONS[key]
+    accent, icon = ICONS.get(key, ICONS["portfolio"])
     color = a.c[accent]
     x, y, size = (17, 16, 36) if small else (27, 26, 48)
     a.add(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{size/4}" fill="{color}" opacity=".14"/>')
@@ -222,7 +225,8 @@ def project(a, key, name, language, lines):
           f'stroke="{color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{icon}</g>')
     tx, ty = (17, 76) if small else (89, 44)
     a.text(tx, ty, name, 19, weight=650)
-    dot = {"JavaScript":"#f1e05a", "TypeScript":"#3178c6"}[language]
+    dot = {"JavaScript":"#f1e05a", "TypeScript":"#3178c6",
+           "Python":"#3572a5", "C#":"#178600"}.get(language, a.c["purple"])
     a.add(f'<circle cx="{tx+5}" cy="{ty+18}" r="5.5" fill="{dot}" stroke="#1f232820"/>')
     a.text(tx+17, ty+23, language, 15.5, "muted")
     arrow(a, w-(32 if small else 39), 25 if small else 30)

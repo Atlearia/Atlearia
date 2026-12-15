@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="461" viewBox="0 0 440 461" role="img" aria-label="Atlearia. I fix bugs in Python libraries. I also make games about physics and pizza.">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="461" viewBox="0 0 440 461" role="img" aria-label="Atlearia. I build apps, games and ML tools. I also fix bugs in Python libraries.">
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
@@ -31,8 +31,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 </g>
 </g>
 <g class="rise" style="animation-delay:0.15s">
-<text x="28" y="134" font-size="18" font-weight="400" text-anchor="start" fill="#edf1fa">I fix bugs in Python libraries.</text>
-<text x="28" y="158" font-size="18" font-weight="400" text-anchor="start" fill="#edf1fa">I also make games about physics and pizza.</text>
+<text x="28" y="134" font-size="18" font-weight="400" text-anchor="start" fill="#edf1fa">I build apps, games and ML tools.</text>
+<text x="28" y="158" font-size="18" font-weight="400" text-anchor="start" fill="#edf1fa">I also fix bugs in Python libraries.</text>
 <text x="28" y="188" font-size="15" font-weight="400" text-anchor="start" fill="#a3adbd">Python  ·  TypeScript  ·  JavaScript</text>
 </g>
 <g class="rise" style="animation-delay:0.35s">
